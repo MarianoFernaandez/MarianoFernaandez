@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Mariano Fernández Blanco · Analista de Sistemas">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Mariano Fernández Blanco · Desarrollador Junior">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
@@ -35,16 +35,16 @@
   </g>
 
   <!-- Texto -->
-  <text x="60" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="4" fill="#22d3ee">ANALISTA DE SISTEMAS · BUENOS AIRES, AR</text>
+  <text x="60" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="4" fill="#22d3ee">DESARROLLADOR JUNIOR · BUENOS AIRES, AR</text>
   <rect x="60" y="92" width="64" height="3" rx="1.5" fill="url(#accent)"/>
   <text x="60" y="142" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#e6edf3">Mariano Fernández Blanco</text>
 
   <!-- Línea con efecto de tipeo -->
   <g clip-path="url(#typing)">
-    <text x="60" y="185" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" fill="#8b98a9">Python · FastAPI · Flask · SQL Server · IA</text>
+    <text x="60" y="185" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" fill="#8b98a9">Python · JavaScript · TypeScript · Git</text>
   </g>
   <rect x="60" y="169" width="9" height="22" fill="#22d3ee">
-    <animate attributeName="x" from="60" to="520" dur="3s" begin="0.4s" fill="freeze"/>
+    <animate attributeName="x" from="60" to="478" dur="3s" begin="0.4s" fill="freeze"/>
     <animate attributeName="opacity" values="1;0;1" dur="1s" begin="3.4s" repeatCount="indefinite"/>
   </rect>
 </svg>
